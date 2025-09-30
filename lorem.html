@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font-family: sans-serif;
+        }
+
+        .container{
+            max-width: 1200px;
+            width: 100%;
+            margin: 0 auto;
+            text-align: center;
+            padding: 150px;
+        }
+
+        img{
+            box-shadow: 10px 5px 30px 0px black;
+        }
+        
+        a{
+            text-decoration: none;
+        }
+
+        code{
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container" style="display: flex; gap: 200px;">
+            <div class="title">
+                <h1 style="display: flex; align-items: center; gap: 10px; font-size: 45px;">
+                    <img src="/img/Без названия.svg" alt="" width="50" height="50" style="box-shadow: none;"> Lorem Picsum <br>
+                </h1>
+                <p style="font-size: 30px; font-weight: 100; font-family: serif;">The Lorem Ipsum for photos.</p>
+            </div>
+            <img src="https://picsum.photos/500/300" alt="Random img">
+        </div>
+    </header>
+    <main>
+        <section style="background: #f4f7fc; text-align: center;">
+            <div class="container">
+                <h1 style="font-size: 30px;">Easy to use, stylish placeholders</h1>
+                <p>Just add your desired image size (width & height) after our URL, and you'll get a random image.</p> <br>
+                <pre>
+                    <code><a href="/img/Без названия.jpg" style="margin-left: -100px; background-color: white; padding: 15px; padding-inline: 200px;">https://picsum.photos/200/300</a></code>
+                </pre>
+                <p>To get a square image, just add the size.</p> <br>
+                <pre>
+                    <code><a href="/img/Без названия.jpg" style="margin-left: -100px; background-color: white; padding: 15px; padding-inline: 200px;">https://picsum.photos/200</a></code>
+                </pre>                
+            </div>
+        </section>
+        <section>
+            <div class="container" style="display: flex; gap: 100px; text-align: start;">
+                <div class="bolak1">
+                    <h1>Specific Image</h1>
+                    <p>Get a specific image by adding <code>/id/{image}</code>  to the start of the url.</p>
+                    <pre>
+                        <code>
+                            <a href="/img/rasm icon.svg" style="margin-left: -200px; background-color: #f4f7fc; padding: 15px; padding-inline: 20px 200px;">https://picsum.photos/id/237/200/300</a>
+                        </code>
+                    </pre>
+                    <p>You can find a list of all the images <a href="images.html">here</a></p>
+                </div>
+                <img src="img/237-536x354 (1).jpg" alt="">
+            </div>
+        </section>
+        <section>
+            <div class="container" style="display: flex; gap: 100px; text-align: start;">
+                <img src="img/866-536x354.jpg" alt="">
+                <div class="bolak1">
+                    <h1>Static Random Image</h1>
+                    <p>Get the same random image every time based on a seed, by adding<code>/seed/{seed}</code>to the start of the url.</p>
+                    <pre>
+                        <code>
+                            <a href="/img/rasm icon.svg" style="margin-left: -200px; background-color: #f4f7fc; padding: 15px; padding-inline: 20px 200px;">https://picsum.photos/seed/picsum/200/300</a>
+                        </code>
+                    </pre>
+                </div>
+            </div>
+        </section>
+        <section>
+            <div class="container" style="display: flex; gap: 100px; text-align: start;">
+                <div class="bolak1">
+                    <h1>Grayscale</h1>
+                    <p>Get a grayscale image by appending   <code>?grayscale</code>  to the end of the url.</p>
+                    <pre>
+                        <code>
+                            <a href="/img/rasm icon.svg" style="margin-left: -200px; background-color: #f4f7fc; padding: 15px; padding-inline: 20px 200px;">https://picsum.photos/200/300?grayscale</a>
+                        </code>
+                    </pre>
+                </div>
+                <img src="img/1084-536x354-grayscale.jpg" alt="">
+            </div>
+        </section>
+        <section>
+            <div class="container" style="display: flex; gap: 100px; text-align: start;">
+                <img src="img/1060-536x354-blur_2.jpg" alt="">
+                <div class="bolak1">
+                    <h1>Blur</h1>
+                    <p>Get a blurred image by appending  <code>?blur</code>  to the end of the url.</p>
+                    <pre>
+                        <code>
+                            <a href="/img/rasm icon.svg" style="margin-left: -200px; background-color: #f4f7fc; padding: 15px; padding-inline: 20px 200px;">https://picsum.photos/200/300/?blur</a>
+                        </code>
+                    </pre>
+                    <p>You can adjust the amount of blur by providing a number between <code>1</code> and <code>10</code></p>
+                    <pre>
+                        <code>
+                            <a href="/img/rasm icon.svg" style="margin-left: -200px; background-color: #f4f7fc; padding: 15px; padding-inline: 20px 200px;">https://picsum.photos/200/300/?blur=2</a>
+                        </code>
+                    </pre>
+                </div>
+            </div>
+        </section>
+        <section>
+            <div class="container" style="display: flex; gap: 100px;">
+                <div class="bolak1" style="text-align: start; ">
+                    <h1>Advanced Usage</h1>
+                    <p>You may combine any of the options above.</p>
+                    <p>For example, to get a specific image that is grayscale and blurred.</p>
+                    <pre>
+                        <code>
+                            <a href="img/870-536x354-blur_2-grayscale.jpg" style="margin-left: -200px; background-color: #f4f7fc; padding: 15px; padding-inline: 20px 200px;">https://picsum.photos/id/870/200/300?grayscale&blur=2</a>
+                        </code>
+                    </pre>
+                    <p>To request multiple images of the same size in your browser, add the  <code>random</code>  query param to prevent the images from being cached:</p>
+                    <pre>
+                        <code style="margin-left: -180px; background-color: #f4f7fc; padding-inline: 20px 200px;">&lt;img src="https://picsum.photos/200/300?random=1"&gt;</code>
+                        <code style="margin-left: -180px; background-color: #f4f7fc; padding-inline: 20px 200px;">&lt;img src="https://picsum.photos/200/300?random=2"&gt;</code>
+                    </pre>
+                    <p>If you need a file ending, you can add  <code>.jpg</code>   to the end of the url.</p>
+                    <pre>
+                        <code>
+                            <a href="images/0-367x267.jpg" style="margin-left: -200px; background-color: #f4f7fc; padding: 15px; padding-inline: 20px 200px;; ">https://picsum.photos/200/300.jpg</a>
+                        </code>
+                    </pre>
+                    <p>To get an image in the WebP format, you can add  <code>.webp</code>    to the end of the url.</p>
+                    <pre>
+                        <code>
+                            <a href="images/1-367x267.jpg" style="margin-left: -200px; background-color: #f4f7fc; padding: 15px; padding-inline: 20px 200px;; ">https://picsum.photos/200/300.webp</a>
+                        </code>
+                    </pre>
+                </div>
+                <img src="img/870-536x354-blur_2-grayscale.jpg" alt="">
+            </div>
+        </section>
+        <section>
+            <div class="container" style="text-align: start; display: flex; gap: 100px;">
+                <div class="bolak1">
+                    <pre style="box-shadow: 0 0 3px 0px black; width: 400px; background-color: none; padding-inline: 20px 0;">
+                        <code style="background: white;">
+[
+    {
+        "id": "0",
+        "author": "Alejandro Escamilla",
+        "width": 5616,
+        "height": 3744,
+        "url": "https://unsplash.com/...",
+        "download_url": "https://picsum.photos/..."
+    }
+]
+                        </code>
+                    </pre>
+                </div>
+                <div class="bolak2">
+                    <h1>List Images</h1>
+                    <p>Get a list of images by using the   <code>/v2/list</code>   endpoint.</p>
+                    <pre>
+                        <code>
+                            <a href="images/11-367x267.jpg" style="margin-left: -200px; background-color: #f4f7fc; padding: 15px; padding-inline: 20px 200px;">https://picsum.photos/v2/list</a>
+                        </code>
+                    </pre>
+                    <p>The API will return 30 items per page by default.</p>
+                    <p> To request another page, use the  <code>?page</code>   parameter.</p>
+                    <p>To change the amount of items per page, use the  <code>?limit</code>   parameter.</p>
+                    <pre>
+                        <code>
+                            <a href="images/12-367x267.jpg" style="margin-left: -200px; background-color: #f4f7fc; padding: 15px; padding-inline: 20px 200px;">https://picsum.photos/v2/list?page=2&limit=100</a>
+                        </code>
+                    </pre>
+                    <p>The <code> Link </code>  header includes pagination information about the next/previous pages</p>
+                </div>
+            </div>
+        </section>
+        <section>
+            <div class="container" style="display: flex; text-align: start;">
+                <div class="bolak1">
+                    <h1>Image Details</h1>
+                    <p>Get information about a specific image by using the <code>  /id/{id}/info  </code> and <code> /seed/{seed}/info </code> endpoints.</p>
+                    <pre>
+                        <code>
+                            <a href="images/12-367x267.jpg" style="margin-left: -200px; background-color: #f4f7fc;  padding-inline: 20px 200px;">https://picsum.photos/id/0/info</a>
+                            <a href="images/15-367x267.jpg" style="margin-left: -200px; background-color: #f4f7fc;  padding-inline: 20px 200px;">https://picsum.photos/seed/picsum/info</a>
+                        </code>
+                    </pre>
+                    <p>You can find out the ID of an image by looking at the  <code> Picsum-ID </code>  header, or the  <code> User Comment </code>  field in the EXIF metadata.</p>
+                </div>
+                <pre style="box-shadow: 0 0 3px 0px black; width: 500px; height: 150px;">
+                    <code style="background: white;">
+    {
+            "id": "0",
+            "author": "Alejandro Escamilla",
+            "width": 5616,
+            "height": 3744,
+            "url": "https://unsplash.com/...",
+            "download_url": "https://picsum.photos/..."
+    }
+                    </code>
+                </pre>
+            </div>
+        </section>
+    </main>
+    <footer style="background: black; color: #fffc;">
+        <div class="container">
+            <p>Proudly powered by Fastly</p>
+            <a href="https://fastly.com" style="color: #fffc;">
+                <img src="img/fastly.svg" alt="fastly img" width="280" height="130" style="box-shadow: none;">
+            </a>
+            <p>Created by 
+                <a href="https://dmarby.se" style="color: #fffc;">David Marby</a>
+                &
+                <a href="https://github.com/Nijikokun" style="color: #fffc;">Nijiko Yonskai</a>
+            </p>
+            <p>
+                <a href="https://github.com/DMarby/picsum-photos" style="color: #fffc;">Source</a>
+            </p>
+            <p>Having trouble? Poke  
+                <a href="https://twitter.com/DMarby" style="color: #fffc;">@DMarby</a>
+                on Twitter
+            </p>
+            <p>Images from 
+                <a href="https://unsplash.com" style="color: #fffc;">Unsplash</a>
+            </p>
+        </div>
+    </footer>
+</body>
+</html>
